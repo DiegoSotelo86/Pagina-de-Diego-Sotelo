@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite mostrar correctamente los acentos y caracteres especiales -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ajusta el área de visualización al ancho de la pantalla -->
+
+    <title>Página de Diego / Deportes, Comida y Música</title>
+
+    <!-- Resume el contenido de la página -->
+    <meta name="description"
+        content="Página de Diego, donde comparto mis gustos por el deporte, comida y música">
+
+    <!-- Palabras clave -->
+    <meta name="keywords"
+        content="Diego, deportes, música, cine, comida">
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Diego Rene Sotelo Lopez">
+
+    <!-- Aviso de contenido propio -->
+    <meta name="copyright"
+        content="© 2026 Diego Rene Sotelo Lopez. Todos los derechos reservados">
+
+    <!-- Cargamos el CSS de Bootstrap desde Internet -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Conectamos nuestro propio archivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <header id="inicio"
+            class="bg-dark text-white text-center p-5 rounded-4 shadow mb-4">
+
+            <p class="text-warning">Mi espacio personal</p>
+
+            <h1 class="display-5 fw-bold">
+                Bienvenido a la página de Diego
+            </h1>
+
+            <p class="lead">
+                Deportes, música, comida y NFL
+            </p>
+
+            <a href="#pasatiempos" class="btn btn-warning">
+                Conoce mis gustos
+            </a>
+
+        </header>
+
+
+        <!-- ALERTA -->
+        <div class="alert alert-info mt-4 mb-4 p-3" role="alert">
+            ¡Bienvenido! Aquí comparto mis gustos por los deportes,
+            la música, la comida y el cine.
+        </div>
+
+        <!-- BOTONES PARA NAVEGAR -->
+        <nav class="navbar navbar-expand-lg bg-light mb-4"
+            aria-label="Secciones de la página">
+
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="#inicio">
+                    Página de Diego
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-controls="menu"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar menú">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <div class="navbar-nav gap-2">
+
+                        <a href="#pasatiempos" class="btn btn-primary">
+                            Mis pasatiempos
+                        </a>
+
+                        <a href="#comidas" class="btn btn-success">
+                            Mis comidas favoritas
+                        </a>
+
+                        <a href="#planes" class="btn btn-warning">
+                            Mis planes para desconectarme
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- NAVS: ENLACES DE NAVEGACIÓN -->
+        <ul class="nav">
+
+            <li class="nav-item">
+                <a class="nav-link active" href="#pasatiempos">
+                    Mis pasatiempos
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#comidas">
+                    Mis comidas
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#planes">
+                    Mis planes
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- PRESENTACIÓN -->
+        <h2>Me gustan mucho los deportes</h2>
+
+        <h3>
+            Me gusta la música y estoy escuchando mucho
+            Carita Linda de Alleh
+        </h3>
+
+        <h4>
+            Me gusta el cine y quiero ver La venganza del Charro Negro
+        </h4>
+
+        <h5>
+            Me gusta mucho la pasta de queso con camarones y la pizza
+        </h5>
+
+        <h6>
+            Mi pasatiempo favorito es jugar fútbol americano y diferentes deportes
+        </h6>
+
+        <!-- CARRUSEL -->
+        <section class="mt-4">
+
+            <h2 class="text-primary">Mis gustos en imágenes</h2>
+
+            <div id="carrusel" class="carousel slide bg-dark">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img
+                            src="img/ejercicio.png"
+                            class="d-block w-100"
+                            alt="Imagen de ejercicio">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJkpmvb-B8J4kZEP569TLILET2kdoJkS2z3c8MLUmvPQ&s=10"
+                            class="d-block w-100"
+                            alt="Imagen Steelers">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Br3rqAdaGqUIjL5kMFEKORw2PfyNoNvTgAHTcTkdwQ&s=10"
+                            class="d-block w-100"
+                            alt="Imagen de camarones">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carrusel"
+                    data-bs-slide="prev"
+                    aria-label="Imagen anterior">
+
+                    <span class="carousel-control-prev-icon"
+                        aria-hidden="true"></span>
+                </button>
+
+                <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carrusel"
+                    data-bs-slide="next"
+                    aria-label="Imagen siguiente">
+
+                    <span class="carousel-control-next-icon"
+                        aria-hidden="true"></span>
+                </button>
+
+            </div>
+        </section>
+
+<!-- =========== GALERÍA INTERACTIVA =========== -->
+
+<section class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+    <h2 class="text-primary">
+        Mi galería interactiva
+    </h2>
+
+    <p>
+        Agrega imágenes sobre tus gustos y pasatiempos.
+    </p>
+
+    <div class="row g-2 mb-4">
+
+        <div class="col-12 col-md-9">
+
+            <label for="urlImagen" class="form-label">
+                Dirección de la imagen
+            </label>
+
+            <input
+                type="url"
+                class="form-control"
+                id="urlImagen"
+                placeholder="https://ejemplo.com/imagen.jpg">
+
+        </div>
+
+        <div class="col-12 col-md-3 d-flex align-items-end">
+
+            <button
+                type="button"
+                class="btn btn-primary w-100"
+                id="agregarImagen">
+
+                <i class="bi bi-image"></i>
+                Agregar imagen
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Aquí aparecerán las imágenes agregadas -->
+
+    <div
+        id="contenedorGaleria"
+        class="row row-cols-1 row-cols-md-3 g-3">
+
+    </div>
+
+</section>
+
+        <!-- TARJETAS -->
+        <section class="mt-4">
+
+            <h2 class="text-primary">Acerca de mis gustos</h2>
+
+            <div class="row g-3">
+
+                <!-- Tarjeta de deportes -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Deportes</h5>
+
+                            <p class="card-text">
+                                Me gustan mucho los deportes y aprender cosas nuevas.
+                            </p>
+
+                            <a href="#planes" class="btn btn-primary">
+                                Conoce mis planes
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de NFL -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card h-100">
+
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJkpmvb-B8J4kZEP569TLILET2kdoJkS2z3c8MLUmvPQ&s=10"
+                            alt="Imagen de Steelers"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">NFL</h3>
+
+                            <p class="card-text">
+                                Me gusta mucho el fútbol americano y
+                                me gustan mucho los Steelers.
+                            </p>
+
+                            <a href="#planes" class="btn btn-secondary">
+                                Conoce mis planes
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de flag -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card mb-4 h-100">
+
+                        <img
+                            src="img/ejercicio.png"
+                            alt="Imagen tocho bandera"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Me gusta el flag</h3>
+
+                            <p class="card-text">
+                                Me gusta mucho hacer deportes y ejercicio
+                                y quiero jugar flag.
+                            </p>
+
+                            <a href="#pasatiempos" class="btn btn-success">
+                                Conoce mis pasatiempos
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de pasta -->
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <div class="card mb-4 border-warning border-3 rounded-4 h-100">
+
+                        <div class="card-header">
+                            La mejor pasta que se ha creado
+                        </div>
+
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Br3rqAdaGqUIjL5kMFEKORw2PfyNoNvTgAHTcTkdwQ&s=10"
+                            alt="Imagen pasta"
+                            class="img-fluid">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Pasta</h3>
+
+                            <p class="card-text">
+                                Me gusta mucho la pasta y más la que
+                                tiene camarones.
+                            </p>
+
+                            <a href="#comidas" class="btn btn-danger">
+                                Conoce mis pasatiempos
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TABS: PESTAÑAS -->
+        <section class="mt-4">
+
+            <h2>Conoce más sobre mis gustos</h2>
+
+            <ul class="nav nav-tabs">
+
+                <li class="nav-item">
+
+                    <button class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-pasatiempos"
+                        type="button">
+
+                        Pasatiempos
+                    </button>
+                </li>
+
+                <li class="nav-item">
+
+                    <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-comidas"
+                        type="button">
+
+                        Comidas
+                    </button>
+                </li>
+
+                <li class="nav-item">
+
+                    <button class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-ejercicio"
+                        type="button">
+
+                        Ejercicio
+                    </button>
+                </li>
+
+            </ul>
+
+            <div class="tab-content mt-3">
+
+                <div class="tab-pane fade show active"
+                    id="tab-pasatiempos">
+
+                    <p>
+                        Me gusta mucho ver la NFL y escuchar música.
+                    </p>
+                </div>
+
+                <div class="tab-pane fade" id="tab-comidas">
+
+                    <p>
+                        Me gusta mucho la gastronomía,
+                        mi platillo favorito es la pasta con camarones.
+                    </p>
+                </div>
+
+                <div class="tab-pane fade" id="tab-ejercicio">
+
+                    <p>
+                        Me gusta hacer ejercicio, ver y practicar deportes.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+                            </p>
+
+                </div>
+
+                <div class="tab-pane fade" id="tab-ejercicio">
+
+                    <p>
+                        Me gusta hacer ejercicio, ver y practicar deportes.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- ===================== TIENDA ====================-->
+<section id="TIENDA" class="mt-4">
+
+    <h2 class="text-primary">Tienda de Diego</h2>
+    <p>Conoce mis productos de colección</p>
+
+    <div class="row justify-content-center">
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card" id="tarjetaProducto">
+
+                <img src="img/Sudadera NFL negra minimalista.png"
+                    class="img-fluid mx-auto"
+                    width="200"
+                    alt="Sudadera NFL">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">Sudadera NFL minimalista</h5>
+
+                    <p class="card-text">
+                        Sudadera NFL minimalista
+                    </p>
+
+                    <h4 class="text-success">$1500</h4>
+
+                    <p id="mensajeProducto"
+                        class="text-danger"
+                        style="display: none;"
+                        aria-live="polite">
+                    </p>
+
+                    <button type="button"
+                        class="btn btn-success mb-2"
+                        id="seleccionarProducto">
+                        Seleccionar producto
+                    </button>
+
+                    <button type="button"
+                        class="btn btn-danger mb-2"
+                        id="retirarProducto">
+                        Retirar producto
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- =========== CARRITO DE COMPRAS =========== -->
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card shadow-sm rounded-4 overflow-hidden">
+
+                <div class="card-header bg-dark text-white">
+
+                    <i class="bi bi-cart3"></i>
+                    Mi carrito de compras
+
+                    <span id="contadorCarrito"
+                        class="badge bg-warning text-dark">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="card-body">
+
+                    <p id="carritoVacio" class="text-secondary">
+                        Tu carrito está vacío.
+                    </p>
+
+                    <ul id="listaCarrito"
+                        class="list-group mb-3">
+                    </ul>
+
+                    <hr>
+
+                    <h5>Total de compra:</h5>
+
+                    <h3 id="totalCarrito" class="text-success">
+                        $0.00
+                    </h3>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================== TESTIMONIOS ====================-->
+
+<section id="testimonios" class="mt-4">
+
+    <h2 class="text-primary">Testimonios</h2>
+
+    <p class="text-center">
+        Esto es lo que dicen los testimonios
+    </p>
+
+    <div class="row g-3">
+
+        <!-- Testimonio 1 -->
+        <div class="col-12 col-md-4">
+
+            <div class="card h-100 text-center shadow">
+
+                <div class="card-body">
+
+                    <img src="img/sofi.png"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 1">
+
+                    <h5 class="card-title">Sofia Miroslava</h5>
+
+                    <p class="card-text">
+                        "Me encanta la página de Diego, y la sección de pasatiempos."
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="col-12 col-md-4">
+
+            <div class="card h-100 text-center shadow">
+
+                <div class="card-body">
+
+                    <img src="img/Nicolas.png"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 2">
+
+                    <h5 class="card-title">Nicolas martines</h5>
+
+                    <p class="card-text">
+                        "Me gusta mucho la sección de comida y los consejos
+                        que da Diego."
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="col-12 col-md-4">
+
+            <div class="card h-100 text-center shadow">
+
+                <div class="card-body">
+
+                    <img src="img/Lucia.png"
+                        class="rounded-circle mx-auto foto-testimonio"
+                        alt="Foto de testimonio 3">
+
+                    <h5 class="card-title">Lucia Montoya</h5>
+
+                    <p class="card-text">
+                        "Me gusta mucho la sección de Ejercicio y los comentarios de Diego."
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LISTA NO ORDENADA -->
+<section class="mt-4">
+
+    <h2 id="pasatiempos">
+        Cosas que hago en mi tiempo libre
+    </h2>
+
+    <ul>
+        <li>Escuchar música</li>
+        <li>Hacer deporte</li>
+        <li>Ver películas</li>
+        <li>Comida</li>
+    </ul>
+
+</section>
+
+
+<!-- LISTA ORDENADA -->
+<section>
+
+    <h2 id="comidas">Mis comidas favoritas</h2>
+
+    <ol>
+        <li>Pasta con camarones</li>
+        <li>Sushi</li>
+        <li>Pizza</li>
+    </ol>
+
+</section>
+
+
+<!-- TABLA -->
+<section class="mt-4">
+
+    <h2 id="planes">Mis planes para desconectarme</h2>
+
+    <div class="table-responsive">
+
+        <table class="table table-bordered">
+
+            <tr>
+                <th>Tiempo disponible</th>
+                <th>Planes</th>
+                <th>Qué necesito para realizarlo</th>
+            </tr>
+
+            <tr>
+                <td>1 hora</td>
+                <td>Escuchar música</td>
+                <td>Televisión y dispositivos móviles</td>
+            </tr>
+
+            <tr>
+                <td>2 horas</td>
+                <td>Ver películas</td>
+                <td>Televisión y películas</td>
+            </tr>
+
+            <tr>
+                <td>3 horas</td>
+                <td>Hacer deportes</td>
+                <td>Balones o accesorios dependiendo del deporte</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- =========== LISTA INTERACTIVA DE PENDIENTES =========== -->
+
+<section id="pendientes"
+    class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+    <h2 class="text-primary">
+        <i class="bi bi-list-check"></i>
+        Mis próximos planes
+    </h2>
+
+    <p>Agrega las actividades que te gustaría realizar.</p>
+
+    <label for="nuevaTarea" class="form-label">
+        Nueva actividad
+    </label>
+
+    <div class="input-group mb-3">
+
+        <input type="text"
+            class="form-control"
+            id="nuevaTarea"
+            placeholder="Escribe un nuevo pendiente...">
+
+        <button type="button"
+            class="btn btn-primary"
+            id="agregarTarea">
+
+            <i class="bi bi-plus-circle"></i>
+            Agregar
+
+        </button>
+
+    </div>
+
+    <ul id="listaTareas" class="list-group mb-3">
+
+        <li id="tarea1" class="list-group-item">
+            Ver la NFL
+        </li>
+
+        <li id="tarea2" class="list-group-item">
+            Aprender más recetas para cocinar
+        </li>
+
+        <li id="tarea3" class="list-group-item">
+            Escuchar nueva musica
+        </li>
+
+    </ul>
+
+    <button type="button"
+        class="btn btn-outline-danger"
+        id="eliminarTarea">
+
+        <i class="bi bi-trash"></i>
+        Eliminar primer pendiente
+
+    </button>
+
+</section>
+
+<!-- OFFCANVAS: PANEL LATERAL -->
+<section class="mt-4">
+
+    <h2>Más información sobre mí</h2>
+
+    <button class="btn btn-primary"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#panelDiego">
+
+        Conoce más sobre Diego
+
+    </button>
+
+    <div class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="panelDiego"
+        aria-labelledby="tituloPanel">
+
+        <div class="offcanvas-header">
+
+            <h5 id="tituloPanel">Acerca de Diego</h5>
+
+            <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Cerrar">
+            </button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <p>
+                Me gusta el ejercicio, la NFL y la comida.
+            </p>
+
+            <p>
+                También disfruto escuchar música y manejar de noche.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FORMULARIO DE GUSTOS -->
+<section class="mt-4 p-4 border rounded-3 bg-light">
+
+    <h2 class="text-center">
+        ¿Qué tanto tenemos en común?
+    </h2>
+
+    <p class="text-center">
+        Cuéntame un poco sobre ti y comparte tus gustos.
+    </p>
+
+    <form id="formularioGustos">
+
+        <!-- INPUT: NOMBRE -->
+        <label for="nombre" class="form-label">
+            ¿Cómo te llamas?
+        </label>
+
+        <input type="text"
+            class="form-control mb-3"
+            id="nombre"
+            placeholder="Escribe tu nombre"
+            required>
+
+        <!-- SELECT: TEMA FAVORITO -->
+        <label for="tema" class="form-label">
+            ¿Qué tema es el que te gusta más?
+        </label>
+
+        <select class="form-select mb-3"
+            id="tema"
+            required>
+
+            <option value="" selected disabled>
+                Selecciona una opción
+            </option>
+
+            <option value="NFL">NFL</option>
+            <option value="comida">Comida</option>
+            <option value="Musica">Música</option>
+            <option value="deportes">Deportes</option>
+
+        </select>
+
+        <!-- CHECKBOX: PASATIEMPOS -->
+        <p>¿Qué haces en tu tiempo libre?</p>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                type="checkbox"
+                id="NFL"
+                checked>
+
+            <label class="form-check-label" for="NFL">
+                Ver la NFL
+            </label>
+
+        </div>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                type="checkbox"
+                id="comida">
+
+            <label class="form-check-label" for="comida">
+                Cocinar
+            </label>
+
+        </div>
+
+        <div class="form-check mb-3">
+
+            <input class="form-check-input"
+                type="checkbox"
+                id="Deportes">
+
+            <label class="form-check-label" for="Deportes">
+                Hacer cualquier tipo de deportes
+            </label>
+
+        </div>
+
+        <!-- RADIO: MÚSICA FAVORITA -->
+        <p>¿Qué música prefieres?</p>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                type="radio"
+                name="musica"
+                id="Pop"
+                checked>
+
+            <label class="form-check-label" for="Pop">
+                Pop
+            </label>
+
+        </div>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                type="radio"
+                name="musica"
+                id="Regueton">
+
+            <label class="form-check-label" for="Regueton">
+                Reguetón
+            </label>
+
+        </div>
+
+        <div class="form-check mb-3">
+
+            <input class="form-check-input"
+                type="radio"
+                name="musica"
+                id="otro">
+
+            <label class="form-check-label" for="otro">
+                Otro género
+            </label>
+
+        </div>
+
+        <!-- TEXTAREA: RECOMENDACIÓN -->
+        <label for="recomendacion" class="form-label">
+            Recomiéndame una película, canción o videojuego
+        </label>
+
+        <textarea class="form-control mb-3"
+            id="recomendacion"
+            rows="3"
+            placeholder="Escribe aquí tu recomendación..."></textarea>
+
+        <!-- BOTONES DEL FORMULARIO -->
+        <div class="d-flex flex-wrap gap-2">
+
+            <button type="submit" class="btn btn-primary">
+                Enviar respuestas
+            </button>
+
+            <button type="reset" class="btn btn-secondary">
+                Limpiar formulario
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+
+<!-- =========== PIE DE PÁGINA =========== -->
+
+<footer class="pie-pagina mt-4 p-3 bg-dark text-white rounded-3">
+
+    <!-- TEXTO IZQUIERDO -->
+    <p class="mb-0">
+        Página de Diego
+    </p>
+
+    <!-- REDES SOCIALES CENTRADAS -->
+    <div class="redes-sociales d-flex justify-content-center gap-3">
+
+        <a href="https://www.instagram.com/steelers/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@steelers"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok">
+            <i class="bi bi-tiktok"></i>
+        </a>
+
+        <a href="https://www.facebook.com/NFL"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="https://www.youtube.com/@NFL"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube">
+            <i class="bi bi-youtube"></i>
+        </a>
+
+        <a href="https://www.whatsapp.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+    </div>
+
+    <!-- BOTÓN DERECHO -->
+    <a href="#inicio" class="btn btn-light btn-volver">
+        Volver al inicio
+    </a>
+
+</footer>
+
+
+    </div>
+
+    <!-- JAVASCRIPT DE BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Conectamos nuestro JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

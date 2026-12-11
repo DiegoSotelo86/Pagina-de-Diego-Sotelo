@@ -1,0 +1,234 @@
+/* Body aplica estos estilos a toda la página */
+body {
+  background-color: whitesmoke; /* Color de fondo */
+  font-family: Arial, sans-serif; /* Fuente */
+  color: #222222; /* Color del texto */
+}
+
+/* Color del texto del título principal
+margin-top agrega espacio superior */
+h1 {
+  color: blue;
+  margin-top: 24px;
+}
+
+/* El punto indica que seleccionamos una clase
+.natación aplica estilos al div con la clase natación */
+.natación {
+  background-color: aliceblue; /* Color de fondo */
+  border: 2px solid navy; /* Borde */
+  padding: 16px; /* Espacio interno */
+  margin-bottom: 24px; /* Espacio inferior */
+}
+
+/* Esta clase resalta las palabras que están dentro de destacado */
+.destacado {
+  color: darkred; /* Color del texto */
+  font-weight: bold; /* Negrita */
+}
+
+/* Deja espacio después de cada sección */
+section {
+  margin-bottom: 32px; /* Espacio inferior */
+}
+
+/* Display: Block coloca cada imagen en su propia línea
+max-width limita el tamaño de la imagen
+height: auto mantiene la proporción de la imagen */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px;
+}
+
+/* border-collapse une los bordes de las celdas */
+table {
+  border-collapse: collapse;
+  background-color: white; /* Color de fondo */
+}
+
+/* La coma aplica los mismos estilos a th y td */
+th, td {
+  border: 1px solid #666666;
+  padding: 8px; /* Espacio interno */
+}
+
+/* Aplica un fondo solo a los encabezados */
+th {
+  background-color: aliceblue;
+}
+
+/* ======== DISEÑO RESPONSIVO =========== */
+/* Media query para pantallas de 600px o menos */
+
+/* pantallas pequeñas, cmomo telefonos moviles*/
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem; /*tamaño de fuente mas pequeña*/
+    }
+}
+/* Panatllas medianas, como tabletas y computadoras */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2.5rem; /* Tamaño de fuente mas grande */
+    }
+}
+
+
+/* =========== GALERÍA INTERACTIVA =========== */
+
+/* Chicos, esta clase dará el mismo tamaño
+a las imágenes que agreguemos desde JavaScript. */
+
+.imagen-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    margin: 0;
+    border-radius: 12px; /* Redondea las esquinas */
+    transition: 0.3s; /* Suaviza la animación */
+}
+
+/* Hover modifica la apariencia de la imagen
+cuando pasamos el cursor sobre ella. */
+
+.imagen-galeria:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========== TIENDA DE DIEGO =========== */
+
+/* Seleccionamos la tarjeta de nuestro producto
+mediante su identificador. */
+
+#tarjetaProducto {
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+/* translateY desplaza ligeramente la tarjeta
+hacia arriba cuando pasamos el cursor. */
+
+#tarjetaProducto:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========== CARRITO DE COMPRAS =========== */
+
+/* Agregamos una separación entre los productos
+que aparecen dentro de nuestra lista. */
+
+#listaCarrito li {
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+
+/* =========== ENCABEZADO PRINCIPAL =========== */
+
+/* Chicos, modificamos únicamente el h1
+que se encuentra dentro del header. */
+
+header h1 {
+    color: white;
+}
+
+
+/* =========== FOTOS DE TESTIMONIOS =========== */
+
+/* Todas las fotografías tendrán el mismo tamaño
+sin importar sus dimensiones originales. */
+
+.foto-testimonio {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+
+/* =========== DISEÑO DEL CARRUSEL =========== */
+
+/* overflow: hidden evita que las imágenes
+sobresalgan de las esquinas redondeadas. */
+
+#carrusel { 
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* Eliminamos el margen de las imágenes
+que se encuentran dentro del carrusel. */
+
+#carrusel .carousel-item img {
+    margin: 0;
+}
+
+
+/* =========== NAVEGACIÓN SUAVE =========== */
+
+/* Chicos, scroll-behavior permite desplazarnos
+suavemente entre las secciones de nuestra página. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+/* =========== PIE DE PÁGINA CENTRADO =========== */
+
+.pie-pagina {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    min-height: 85px;
+}
+
+/* Texto de la izquierda */
+.pie-pagina p {
+    justify-self: start;
+}
+
+/* Redes sociales en el centro */
+.redes-sociales {
+    justify-self: center;
+    align-items: center;
+}
+
+.redes-sociales a {
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover {
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+/* Botón de la derecha */
+.btn-volver {
+    justify-self: end;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .pie-pagina {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 15px;
+    }
+
+    .pie-pagina p,
+    .redes-sociales,
+    .btn-volver {
+        justify-self: center;
+    }
+}
+
